@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-14T22:53:10 IST" name="Default suite" finished-at="2025-08-14T22:54:01 IST" duration-ms="51094">
+    <groups>
+    </groups>
+    <test started-at="2025-08-14T22:53:10 IST" name="Default test" finished-at="2025-08-14T22:54:01 IST" duration-ms="51094">
+      <class name="testcases.Tc_1">
+        <test-method is-config="true" signature="launchbrowser()[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:10 IST" name="launchbrowser" finished-at="2025-08-14T22:53:19 IST" duration-ms="8932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchbrowser -->
+        <test-method signature="login()[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:19 IST" name="login" finished-at="2025-08-14T22:53:20 IST" duration-ms="1859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="employee_details(java.lang.String,java.lang.String)[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:22 IST" name="employee_details" data-provider="creationOfEmployeeDetails" finished-at="2025-08-14T22:53:28 IST" depends-on-methods="testcases.Tc_1.login" duration-ms="5854" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[annie]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[marls]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employee_details -->
+        <test-method signature="employee_details(java.lang.String,java.lang.String)[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:28 IST" name="employee_details" data-provider="creationOfEmployeeDetails" finished-at="2025-08-14T22:53:33 IST" depends-on-methods="testcases.Tc_1.login" duration-ms="5204" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ameley]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[smith]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employee_details -->
+        <test-method signature="employee_details(java.lang.String,java.lang.String)[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:33 IST" name="employee_details" data-provider="creationOfEmployeeDetails" finished-at="2025-08-14T22:53:39 IST" depends-on-methods="testcases.Tc_1.login" duration-ms="5824" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[aiden]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[hills]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employee_details -->
+        <test-method signature="checkEmpExists()[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:39 IST" name="checkEmpExists" finished-at="2025-08-14T22:53:58 IST" depends-on-methods="testcases.Tc_1.employee_details" duration-ms="19710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkEmpExists -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.Tc_1@6e9a5ed8]" started-at="2025-08-14T22:53:58 IST" name="teardown" finished-at="2025-08-14T22:54:01 IST" duration-ms="2305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.Tc_1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
